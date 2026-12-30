@@ -63,7 +63,7 @@
 
 本系統的 DTW V2 參考骨架資料、MediaPipe 偵測模型與完整執行環境均存放於 Google Drive。若欲親自執行本專案，請透過以下連結取得完整檔案：
 
-- **完整執行資料夾（唯讀共用）**：[Google Drive - NBA_Project 共用連結]([<請貼上你的 Google Drive 唯讀共用連結>](https://drive.google.com/drive/folders/136wuNVAIyymCmzwYMECMlheJXArBzsj4?usp=sharing))
+- **完整執行資料夾**：[Google Drive - NBA_Project 共用連結]([<請貼上你的 Google Drive 唯讀共用連結>](https://drive.google.com/drive/folders/136wuNVAIyymCmzwYMECMlheJXArBzsj4?usp=sharing))
 - **內含必要檔案**：
   - `NBA_Project/Models/pose_landmarker_heavy.task`（MediaPipe 骨架偵測模型）
   - 六個球星參考資料夾：`Features_curry_6d`、`Phase_Analysis`、`Klay_Thompson_Project`、`Jayson_Tatum_Project`、`Kevin_Durant_Project`、`Anthony_Edwards_Project`
